@@ -62,7 +62,9 @@ phd:
   id: dongwook-kim
 - name: Joonwon Choi
   id: joonwon-choi
-ms: []
+ms:
+- name: Jeeon Bae
+  id: jeeon-bae
 intern: []
 parttime:
 - name: Kyungho Kang
